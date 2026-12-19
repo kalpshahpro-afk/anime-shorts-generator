@@ -1,0 +1,4 @@
+# Copy this file to gemini_keys.txt and paste your own Gemini API key(s) below.
+# One key per line (# comments allowed). Never commit gemini_keys.txt!
+AIzaSyYOUR_FIRST_KEY_HERE
+AIzaSyYOUR_SECOND_KEY_HERE

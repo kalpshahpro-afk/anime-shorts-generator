@@ -1,0 +1,20 @@
+# Secrets
+gemini_keys.txt
+.env
+*.key
+
+# Caches & local outputs
+.shorts_cache/
+separator_templates/*.npy
+__pycache__/
+*.pyc
+*.mp4
+*.mkv
+*.mov
+*.m4v
+*.webm
+*_plan.json
+*_review.json
+*_chapters.txt
+descriptions.json
+compilations.json
